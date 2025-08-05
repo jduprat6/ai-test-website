@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Test Website - Home</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <h1>How We Built This Website</h1>
+        <p>This website documents the step-by-step process of creating a test website using Claude Code CLI and GitHub.</p>
+        
+        <section class="steps">
+            <h2>Steps We Followed</h2>
+            
+            <div class="step">
+                <h3>Step 1: Set Up GitHub CLI</h3>
+                <p>We installed GitHub CLI using Chocolatey package manager on Windows:</p>
+                <code>choco install gh -y</code>
+            </div>
+            
+            <div class="step">
+                <h3>Step 2: Authenticate with GitHub</h3>
+                <p>We authenticated Claude Code with GitHub using device authentication:</p>
+                <code>gh auth login</code>
+                <p>This connected us to GitHub account: jduprat6</p>
+            </div>
+            
+            <div class="step">
+                <h3>Step 3: Create Repository</h3>
+                <p>We created a new public repository on GitHub:</p>
+                <code>gh repo create ai-test-website --public --description "A simple 2-page test website"</code>
+                <p>Repository URL: <a href="https://github.com/jduprat6/ai-test-website">https://github.com/jduprat6/ai-test-website</a></p>
+            </div>
+            
+            <div class="step">
+                <h3>Step 4: Clone Repository</h3>
+                <p>We cloned the empty repository to our local machine:</p>
+                <code>git clone https://github.com/jduprat6/ai-test-website.git</code>
+            </div>
+            
+            <div class="step">
+                <h3>Step 5: Create HTML Pages</h3>
+                <p>We're currently creating this index.html file and will create an about.html page next.</p>
+            </div>
+            
+            <div class="step">
+                <h3>Step 6: Add Styling (Coming Next)</h3>
+                <p>We'll add CSS styling to make the website look better.</p>
+            </div>
+            
+            <div class="step">
+                <h3>Step 7: Push to GitHub (Final Step)</h3>
+                <p>We'll commit and push all our changes to the GitHub repository.</p>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 AI Test Website. Created with Claude Code CLI and GitHub.</p>
+    </footer>
+</body>
+</html>
